@@ -222,7 +222,7 @@ nav {
 /* ─── Page Layout: main + FB sidebar ─── */
 .page-layout {
   display: grid;
-  grid-template-columns: 1fr 350px;
+  grid-template-columns: 1fr 360px;
   min-height: 100vh;
   position: relative;
   z-index: 1;
@@ -264,17 +264,74 @@ nav {
   opacity: 0.85;
 }
 
+/* 粉專外掛只用來顯示標頭（新版專頁的時間軸 Facebook 不提供），貼文改用下方單篇嵌入 */
 .fb-page-wrap {
-  flex: 1;
+  flex-shrink: 0;
   overflow: hidden;
+  padding: 8px 5px 0;
 }
 
 .fb-page-wrap iframe {
   width: 100%;
-  height: 100%;
-  min-height: 700px;
+  height: 130px;
   border: none;
   display: block;
+}
+
+.fb-posts {
+  flex: 1;
+  padding: 10px 5px 18px;
+  overflow-x: hidden; /* Facebook 貼文最小 350px，極窄手機時避免撐出橫向捲軸 */
+}
+
+.fb-posts-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0 6px 10px;
+}
+
+.fb-post-item {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.fb-post-item .fb-post { max-width: 100%; }
+
+/* SDK 未載入（被擋或尚未進入視口）時顯示的備用卡片 */
+.fb-post-item blockquote {
+  margin: 0;
+  width: 100%;
+}
+.fb-post-item blockquote a {
+  display: block;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  line-height: 1.55;
+  box-shadow: var(--shadow);
+}
+.fb-post-item blockquote a:hover { border-color: var(--border-hover); }
+.fb-post-item blockquote .fb-post-cta {
+  display: block;
+  margin-top: 0.4rem;
+  color: #1877F2;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.fb-posts-more {
+  display: block;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1877F2;
+  text-decoration: none;
+  margin-top: 4px;
 }
 
 @keyframes spin { to { transform: rotate(360deg); } }
@@ -856,7 +913,7 @@ footer {
     border-left: none;
     border-top: 1px solid var(--border);
   }
-  .fb-page-wrap iframe { min-height: 500px; }
+  .fb-page-wrap { max-width: 500px; width: 100%; margin: 0 auto; }
 }
 @media (max-width: 680px) {
   .academic-grid { grid-template-columns: 1fr; }
@@ -1567,9 +1624,9 @@ footer {
       <!-- iframe：src 由 IntersectionObserver 在進入視口時才填入 (節省 LCP) -->
       <iframe
         id="fb-iframe"
-        title="邱芳瑋醫師 Facebook 粉絲團最新貼文"
-        data-src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61576486042172&tabs=timeline&width=340&height=800&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false"
-        width="340" height="800"
+        title="邱芳瑋醫師 Facebook 粉絲團"
+        data-src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fcfwgi&tabs=&width=350&height=130&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=false"
+        width="350" height="130"
         loading="lazy"
         style="border:none;overflow:hidden;border-radius:12px;display:block;"
         scrolling="no" frameborder="0"
@@ -1586,6 +1643,24 @@ footer {
         </a>
       </div>
     </div>
+
+    <!-- 最新貼文：單篇嵌入（Embedded Posts）。每週更新：把新貼文網址加在 FB-POSTS 清單最上面，保留 1–2 篇 -->
+    <section class="fb-posts" id="fb-posts" aria-label="粉絲團最新貼文">
+      <h4 class="fb-posts-title">📌 粉絲團最新貼文</h4>
+      <!-- FB-POSTS-START -->
+      <div class="fb-post-item">
+        <div class="fb-post" data-href="https://www.facebook.com/61576486042172/posts/pfbid02C4dEeBMSGjXd4voCwuw2m3Bn4ZMSrn8PpWjUUkvzUY61YAq8N8Auzcg31FCVG9iWl/" data-width="350" data-show-text="true">
+          <blockquote cite="https://www.facebook.com/61576486042172/posts/pfbid02C4dEeBMSGjXd4voCwuw2m3Bn4ZMSrn8PpWjUUkvzUY61YAq8N8Auzcg31FCVG9iWl/" class="fb-xfbml-parse-ignore">
+            <a href="https://www.facebook.com/61576486042172/posts/pfbid02C4dEeBMSGjXd4voCwuw2m3Bn4ZMSrn8PpWjUUkvzUY61YAq8N8Auzcg31FCVG9iWl/" target="_blank" rel="noopener">
+              醫學新聞週報（2026 第51週）<br>冬至湯圓是主食，不是點心
+              <span class="fb-post-cta">到粉絲團看全文 →</span>
+            </a>
+          </blockquote>
+        </div>
+      </div>
+      <!-- FB-POSTS-END -->
+      <a class="fb-posts-more" href="https://www.facebook.com/cfwgi" target="_blank" rel="noopener">看更多貼文 →</a>
+    </section>
   </aside>
 
 </div><!-- /page-layout -->
@@ -2858,6 +2933,36 @@ function initGSAP() {
       io.observe(fbIframe);
     } else {
       loadFb();
+    }
+  }
+
+  // ─── FB 單篇貼文嵌入：貼文區接近視口才載入 SDK（被擋時保留備用卡片） ───
+  const fbPosts = document.getElementById('fb-posts');
+  if (fbPosts && fbPosts.querySelector('.fb-post')) {
+    let sdkRequested = false;
+    const loadSdk = () => {
+      if (sdkRequested) return;
+      sdkRequested = true;
+      // 手機版側欄排到內容下方、寬度較大時，讓貼文跟著容器寬度（350–500px）
+      const w = Math.max(350, Math.min(500, Math.floor(fbPosts.clientWidth - 10)));
+      fbPosts.querySelectorAll('.fb-post').forEach((el) => el.setAttribute('data-width', String(w)));
+      if (!document.getElementById('fb-root')) {
+        const root = document.createElement('div');
+        root.id = 'fb-root';
+        document.body.prepend(root);
+      }
+      const s = document.createElement('script');
+      s.async = true; s.defer = true; s.crossOrigin = 'anonymous';
+      s.src = 'https://connect.facebook.net/zh_TW/sdk.js#xfbml=1&version=v21.0';
+      document.body.appendChild(s);
+    };
+    if ('IntersectionObserver' in window) {
+      const io2 = new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting)) { loadSdk(); io2.disconnect(); }
+      }, { rootMargin: '300px' });
+      io2.observe(fbPosts);
+    } else {
+      loadSdk();
     }
   }
 })();

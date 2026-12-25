@@ -1,6 +1,341 @@
 {
   "weeks": [
     {
+      "date": "2026-12-25",
+      "week_label": "2026 第52週",
+      "taiwan_news": [
+        {
+          "id": "tw-20261225-01",
+          "title": "健保擬推「當日住院手術」給付：71項盤點、17項初步有共識",
+          "summary": "衛福部盤點71項手術，其中46項可移至門診，17項已有初步共識。規劃2027年推出當日住院手術：當天報到、手術，當天或隔天中午前出院也比照住院給付；目前仍在研議，項目清單與上路日期尚未公告。",
+          "url": "https://www.cna.com.tw/news/aipl/202612230243.aspx",
+          "source": "中央社",
+          "category": "健康政策",
+          "tag": "健康政策",
+          "slot": "A",
+          "topic": "當日住院手術給付",
+          "pub_date": "2026-12-23"
+        },
+        {
+          "id": "tw-20261225-02",
+          "title": "台灣軟珊瑚找到抗發炎新線索，小鼠急性結腸炎症狀獲改善",
+          "summary": "國衛院、海生館與中山大學團隊從人工養殖軟珊瑚的天然物，找到首個海洋來源的STING蛋白質降解劑，並開發出可口服的小分子。小鼠急性結腸炎症狀獲改善；目前仍是動物實驗，尚未進入人體試驗。",
+          "url": "https://www.mohw.gov.tw/cp-16-88811-1.html",
+          "source": "衛生福利部",
+          "category": "肝膽腸胃",
+          "tag": "肝膽腸胃",
+          "slot": "B",
+          "topic": "軟珊瑚STING結腸炎新藥",
+          "pub_date": "2026-12-21"
+        },
+        {
+          "id": "tw-20261225-03",
+          "title": "新疆3例MERS感染源未明，疾管署提醒旅客返國留意14天",
+          "summary": "WHO公布烏魯木齊3例MERS、1人死亡，為中國2015年以來首度通報；367名接觸者中尚未發現續發病例。台灣至今無確診。前往當地勿接觸駱駝、勿生飲動物奶，返國14天內發燒或咳嗽請戴口罩就醫並告知旅遊史。",
+          "url": "https://www.cdc.gov.tw/Bulletin/Detail/c6Uur9_5S5ZfyzswypcMmA?typeid=9",
+          "source": "衛福部疾病管制署",
+          "category": "健康政策",
+          "tag": "健康政策",
+          "slot": "C",
+          "topic": "新疆MERS疫情",
+          "pub_date": "2026-12-21"
+        },
+        {
+          "id": "tw-20261225-04",
+          "title": "跨年尾牙聚餐：白天刻意挨餓、空腹喝酒是兩大地雷",
+          "summary": "醫師提醒，餐前挨餓容易吃過量、血糖波動大，空腹飲酒則讓酒精吸收更快。建議午餐清爽但不要不吃，先吃菜和豆魚肉、最後吃澱粉；5%啤酒男性每日不超過508毫升、女性254毫升，但限量內也非零風險。",
+          "url": "https://health.ltn.com.tw/article/breakingnews/5683641",
+          "source": "自由健康網",
+          "category": "減重代謝",
+          "tag": "減重代謝",
+          "slot": "D",
+          "topic": "聚餐挨餓空腹飲酒",
+          "pub_date": "2026-12-25"
+        },
+        {
+          "id": "tw-20261225-05",
+          "title": "糞便潛血異常沒追蹤？六旬男加做胃鏡揪出1公分早期胃腺癌",
+          "summary": "台中一名六旬男子瘦了2公斤、沒有胃痛，醫師注意到先前糞便潛血異常未處理，安排胃鏡與大腸鏡，在食道與胃交界處發現約1公分早期腺癌。醫師提醒，潛血檢查主要針對大腸，無法用來篩檢食道癌或胃癌。",
+          "url": "https://health.tvbs.com.tw/cancer/368385",
+          "source": "TVBS健康2.0",
+          "category": "癌症",
+          "tag": "癌症",
+          "slot": "E",
+          "topic": "潛血異常追出胃賁門癌",
+          "pub_date": "2026-12-24"
+        }
+      ],
+      "academic": {
+        "nejm": [
+          {
+            "id": "nejm-20261225-01",
+            "title": "Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis.",
+            "title_zh": "Atacicept 治療 IgA 腎病變：第三期試驗最終療效分析",
+            "url": "https://doi.org/10.1056/NEJMoa2610103",
+            "journal": "NEJM",
+            "category": "腎臟／新藥",
+            "abstract": "Final results of ORIGIN 3, a phase 3 trial of weekly subcutaneous atacicept 150 mg versus placebo in 428 treated adults with IgA nephropathy. Mean eGFR change at week 52 was -0.11 versus -5.69 mL/min/1.73 m², and the annualized slope through week 104 was -0.60 versus -5.60 (both P<0.001). Composite kidney disease progression occurred in 5.1% versus 17.8% (HR 0.24). Serious adverse events occurred in 7.0% versus 15.4%.",
+            "abstract_zh": "ORIGIN 3第三期試驗最終結果：428名IgA腎病變成人每週皮下注射atacicept 150 mg或安慰劑。第52週eGFR變化為-0.11對-5.69 mL/min/1.73 m²，至第104週年化降幅為0.60對5.60（皆P<0.001）；腎病惡化複合事件5.1%對17.8%（HR 0.24），嚴重不良事件7.0%對15.4%。",
+            "pub_date": "2026-12-17"
+          },
+          {
+            "id": "nejm-20261225-02",
+            "title": "Sevabertinib and Acquired Resistance in HER2-Mutant Non-Small-Cell Lung Cancer.",
+            "title_zh": "Sevabertinib 用於 HER2 突變非小細胞肺癌及其後天抗藥性",
+            "url": "https://doi.org/10.1056/NEJMoa2612603",
+            "journal": "NEJM",
+            "category": "腫瘤（肺癌）",
+            "abstract": "In this open-label phase 1-2 study, oral sevabertinib 20 mg twice daily was given to 73 previously untreated patients with advanced HER2-mutant non-small-cell lung cancer. Objective response was 75%, median response duration 15.1 months and median progression-free survival 13.5 months. In 31 mostly pretreated patients with active brain metastases, intracranial response was 26%. Diarrhea was the most common adverse event (grade 3 in 5%). HER2 T862A was the commonest acquired resistance mechanism.",
+            "abstract_zh": "開放性第一／二期試驗，73名未曾治療的晚期HER2突變非小細胞肺癌患者口服sevabertinib 20 mg每日兩次，客觀反應率75%，反應持續中位數15.1個月，無惡化存活中位數13.5個月。31名活動性腦轉移者顱內反應率26%。腹瀉最常見（3級5%）；HER2 T862A為主要後天抗藥機轉。",
+            "pub_date": "2026-12-17"
+          },
+          {
+            "id": "nejm-20261225-03",
+            "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.",
+            "title_zh": "Elranatamab 用於抗 CD38 治療後復發或難治型多發性骨髓瘤",
+            "url": "https://doi.org/10.1056/NEJMoa2613294",
+            "journal": "NEJM",
+            "category": "血液腫瘤",
+            "abstract": "This phase 3 trial randomized 523 patients with relapsed or refractory multiple myeloma, previously given anti-CD38 therapy and lenalidomide, to the bispecific antibody elranatamab or investigator's choice of combination therapy. Twelve-month progression-free survival was 74.1% versus 48.3% (P<0.001), and complete response or better 42.6% versus 7.7%. Overall survival data are immature. Cytokine release syndrome occurred in 69.8% with elranatamab, and grade 3-4 infections in 26.7% versus 18.1%.",
+            "abstract_zh": "第三期試驗將523名曾用抗CD38藥物與lenalidomide的復發或難治型多發性骨髓瘤患者，隨機分至雙特異性抗體elranatamab或醫師選擇的合併療法。12個月無惡化存活率74.1%對48.3%（P<0.001），完全緩解以上42.6%對7.7%；整體存活資料未成熟。3–4級感染26.7%對18.1%，需積極監測。",
+            "pub_date": "2026-12-15"
+          }
+        ],
+        "lancet": [
+          {
+            "id": "lancet-20261225-01",
+            "title": "Mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide for relapsed or refractory follicular lymphoma (CELESTIMO): primary results of a global, open-label, randomised, phase 3 trial.",
+            "title_zh": "Mosunetuzumab 或 rituximab 併用 lenalidomide 治療復發／難治型濾泡性淋巴瘤：CELESTIMO 第三期試驗",
+            "url": "https://doi.org/10.1016/S0140-6736(26)02364-0",
+            "journal": "The Lancet",
+            "category": "血液腫瘤",
+            "abstract": "CELESTIMO randomized 404 patients with relapsed or refractory follicular lymphoma to lenalidomide plus either the bispecific antibody mosunetuzumab or rituximab. After a median 42.9 months, progression-free survival was longer with mosunetuzumab (HR 0.70; 95% CI 0.51-0.96; P=0.027), with 36-month rates of 64.0% versus 54.7%. Grade 3 or higher adverse events were more frequent (78% versus 65%). Cytokine release syndrome occurred in 39%, was mostly low grade, and resolved in all cases.",
+            "abstract_zh": "CELESTIMO試驗將404名復發或難治型濾泡性淋巴瘤患者隨機分組，以lenalidomide併用mosunetuzumab或rituximab。追蹤中位數42.9個月，mosunetuzumab組無惡化存活較佳（HR 0.70，P=0.027），36個月為64.0%對54.7%；3級以上不良事件較多（78%對65%），細胞激素釋放症候群39%，多屬輕度且均緩解。",
+            "pub_date": "2026-12-15"
+          },
+          {
+            "id": "lancet-20261225-02",
+            "title": "Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial.",
+            "title_zh": "乳房重建術中局部抗生素沖洗可否預防植入物感染：BREAST-AB 隨機雙盲試驗",
+            "url": "https://doi.org/10.1016/S0140-6736(26)02283-X",
+            "journal": "The Lancet",
+            "category": "外科／感染預防",
+            "abstract": "BREAST-AB analysed 1,007 women having implant- or expander-based breast reconstruction at six Danish hospitals. Implants were irrigated with gentamicin, cefazolin and vancomycin or with saline, on top of systemic prophylaxis. In unilateral surgery, explantation within 180 days occurred in 10% versus 15%. Overall, antibiotic irrigation lowered the odds of all-cause explantation (adjusted OR 0.64; 95% CI 0.45-0.91; P=0.014), an absolute reduction of 3.7 percentage points. No deaths occurred.",
+            "abstract_zh": "BREAST-AB在丹麥六家醫院分析1,007名接受植入物或擴張器乳房重建的女性，在全身性預防抗生素之外，術中以三種抗生素溶液或生理食鹽水沖洗植入物。單側重建者180天內取出率10%對15%；整體抗生素沖洗降低植入物取出風險（校正OR 0.64，P=0.014），絕對降幅3.7個百分點。",
+            "pub_date": "2026-12-16"
+          }
+        ],
+        "jama": [
+          {
+            "id": "jama-20261225-01",
+            "title": "Toward a Healthier Future Through Obesity Prevention and Care: The JAMA Summit Report on Obesity.",
+            "title_zh": "透過肥胖預防與照護邁向更健康的未來：JAMA 肥胖高峰會報告",
+            "url": "https://doi.org/10.1001/jama.2026.19759",
+            "journal": "JAMA",
+            "category": "肥胖代謝",
+            "abstract": "This JAMA Summit report notes that obesity affects more than 1 billion people worldwide, including nearly half of US adults. It treats obesity as a chronic disease shaped by genetics, biology, behavior and environment, and judges the impact of current prevention measures inadequate. GLP-1 receptor agonists offer a major opportunity, but access, cost, tolerability and long-term use remain problems. The authors call for coordinated action on food policy, stigma, payment reform and long-term care.",
+            "abstract_zh": "JAMA高峰會報告指出，全球逾10億人有肥胖問題，美國近半數成人符合定義。報告將肥胖視為受基因、生理、行為與環境影響的慢性病，認為現有預防措施成效不足。GLP-1藥物帶來重要契機，但可近性、費用、耐受性與長期使用仍是挑戰，需同步改善食物政策、去汙名與長期照護。",
+            "pub_date": "2026-12-15"
+          },
+          {
+            "id": "jama-20261225-02",
+            "title": "Individualized Cardiac Index-Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery: The PELICAN Randomized Clinical Trial.",
+            "title_zh": "高風險患者接受重大腹部手術時，以個人化心臟指數導引血流動力學治療：PELICAN 隨機試驗",
+            "url": "https://doi.org/10.1001/jama.2026.18574",
+            "journal": "JAMA",
+            "category": "腹部手術／麻醉",
+            "abstract": "PELICAN tested whether targeting each patient's own preoperative resting cardiac index improves outcomes in high-risk patients having elective major abdominal surgery at 12 European university centers. Among 1,095 patients analyzed, the 7-day composite of acute kidney injury, myocardial injury, severe infection, cardiac arrest or death occurred in 44.3% with individualized therapy versus 46.9% with routine care (relative risk 0.94; P=.38). No individual component differed between groups.",
+            "abstract_zh": "PELICAN試驗在歐洲12家大學醫院，檢驗術中以病人術前靜息心臟指數為目標，能否改善高風險重大腹部手術預後。分析1,095人，術後7天急性腎損傷、心肌損傷、嚴重感染、心跳停止或死亡的複合事件為44.3%對46.9%（RR 0.94，P=.38），個別項目亦無差異，未見優於常規照護。",
+            "pub_date": "2026-12-22"
+          },
+          {
+            "id": "jama-20261225-03",
+            "title": "Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND.",
+            "title_zh": "穩定型冠心病先做侵入性治療或先用藥？ISCHEMIA-EXTEND 長期存活結果",
+            "url": "https://doi.org/10.1001/jama.2026.20375",
+            "journal": "JAMA",
+            "category": "心血管",
+            "abstract": "ISCHEMIA-EXTEND followed 5,179 patients with chronic coronary disease and moderate or severe ischemia for a median of 9 years. Estimated 11-year all-cause mortality was 25.8% with an initial invasive strategy and 26.9% with initial medical therapy alone (adjusted HR 0.97; 95% CI 0.86-1.09). Cardiovascular mortality was 15.8% versus 17.1%, also not significantly different. The trial excluded left main disease, unacceptable angina and recent acute coronary syndrome.",
+            "abstract_zh": "追蹤5,179名中重度缺血的慢性冠心病患者，中位數9年。11年全因死亡率在初始侵入性治療組為25.8%、先以藥物治療組26.9%（校正HR 0.97），無顯著差異；心血管死亡15.8%對17.1%亦未達顯著。研究排除左主幹病變、無法忍受的心絞痛與近期急性冠心症患者。",
+            "pub_date": "2026-12-22"
+          },
+          {
+            "id": "jama-20261225-04",
+            "title": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: The FOCUS Randomized Clinical Trial.",
+            "title_zh": "急性缺血性中風取栓合併選擇性動脈內降溫：FOCUS 隨機試驗",
+            "url": "https://doi.org/10.1001/jama.2026.23967",
+            "journal": "JAMA",
+            "category": "神經／腦中風",
+            "abstract": "FOCUS randomized 258 patients with anterior-circulation large vessel occlusion stroke at 12 Chinese centers to thrombectomy with or without intra-arterial infusion of 4 °C saline. Median 90-day modified Rankin Scale score was 2 with cooling versus 3 without, a nonsignificant difference (adjusted common OR 1.16; 95% CI 0.75-1.79; P=.51). Any intracranial hemorrhage occurred in 26.9% versus 45.3%, and procedure-related complications in 8.5% versus 4.7%.",
+            "abstract_zh": "FOCUS試驗在中國12個中心，將258名前循環大血管阻塞中風患者隨機分為取栓加動脈內4°C生理食鹽水降溫，或單純取栓。90天mRS中位數2分對3分，差異未達顯著（校正OR 1.16，P=.51）；任何顱內出血26.9%對45.3%，手術相關併發症8.5%對4.7%，未證實可改善功能預後。",
+            "pub_date": "2026-12-11"
+          }
+        ],
+        "gastro": [
+          {
+            "id": "gastro-20261225-01",
+            "title": "Impact of Organized Colorectal Cancer Screening on Cancer Incidence and Mortality Disparities by Sex and Race/Ethnicity.",
+            "title_zh": "有組織的大腸癌篩檢對不同性別與族裔發生率及死亡率差距的影響",
+            "url": "https://doi.org/10.1053/j.gastro.2026.11.029",
+            "journal": "Gastroenterology",
+            "category": "大腸癌篩檢",
+            "abstract": "This retrospective cohort covered more than 1.1 million screening-eligible adults in two US community health systems from 2000 to 2019, before and after annual fecal immunochemical test outreach began in 2006. Screening uptake rose from 35.4% in 2005 to 79.9% in 2019. Colorectal cancer incidence eventually fell 39.1% and cancer-specific mortality fell 45.5%, with similar declines in men and women and narrower gaps between racial and ethnic groups.",
+            "abstract_zh": "回溯性世代研究納入兩個社區醫療體系逾110萬名符合篩檢資格的成人（2000–2019年）。2006年起主動推動每年糞便免疫潛血檢查後，篩檢率由35.4%升至79.9%，大腸癌發生率最終下降39.1%、死亡率下降45.5%，男女降幅相近，族裔間差距也明顯縮小。",
+            "pub_date": "2026-12-23"
+          },
+          {
+            "id": "gastro-20261225-02",
+            "title": "Bacterial Lysophospholipids Link Dietary Phosphatidylcholine to Visceral Hypersensitivity in Irritable Bowel Syndrome.",
+            "title_zh": "腸道菌產生的溶血磷脂，串起飲食中的磷脂醯膽鹼與腸躁症內臟過敏",
+            "url": "https://doi.org/10.1053/j.gastro.2026.11.016",
+            "journal": "Gastroenterology",
+            "category": "腸躁症／腸道菌",
+            "abstract": "Fecal lysophosphatidylcholine and lysophosphatidic acid were compared in 34 patients with irritable bowel syndrome and 25 healthy controls. About one-third of patients had elevated levels, which correlated with pain severity. Germ-free mice given microbiota from these patients became hypersensitive to colorectal distension only when fed a phosphatidylcholine-enriched diet. Blocking TRPC5 and LPA1/3 receptors reduced the effect in mice, pointing to a diet- and microbe-dependent pathway that still needs clinical testing.",
+            "abstract_zh": "研究比較34名腸躁症患者與25名健康人的糞便，約三分之一患者的溶血磷脂（LPC/LPA）偏高，且與疼痛程度相關。無菌鼠移植這些患者的腸道菌後，只有在高磷脂醯膽鹼飲食下才出現內臟過敏；阻斷TRPC5與LPA1/3受體可減輕。屬機轉研究，仍待臨床驗證。",
+            "pub_date": "2026-12-04"
+          },
+          {
+            "id": "gastro-20261225-03",
+            "title": "Can Noninvasive Test Dynamics Serve as Surrogate End Points for Histologic Improvement in Metabolic Dysfunction-Associated Steatohepatitis? A Systematic Review and Bayesian Meta-Analysis.",
+            "title_zh": "非侵入性檢查的變化能否代替切片，評估代謝性脂肪肝炎改善？系統性回顧與貝氏統合分析",
+            "url": "https://doi.org/10.1016/j.cgh.2026.08.030",
+            "journal": "Clin Gastroenterol Hepatol",
+            "category": "脂肪肝炎／非侵入檢查",
+            "abstract": "This review pooled 35 randomized trials and 3 post hoc analyses in MASH. Each 30% fall in liver stiffness was associated with fibrosis improvement (OR 2.67, F4-excluded studies) and MASH resolution (OR 2.46); a 30% fall in MRI liver fat was associated with MASH resolution (OR 1.92). Trial-level surrogacy was mostly weak, with only liver fat showing probable moderate surrogacy for MASH resolution (R² 62%), so noninvasive tests cannot yet consistently replace biopsy endpoints.",
+            "abstract_zh": "彙整35項隨機試驗與3項事後分析。肝硬度每下降30%，與纖維化改善（OR 2.67，排除F4之研究）及MASH緩解（OR 2.46）相關；肝脂肪每降30%，與MASH緩解相關（OR 1.92）。但試驗層級的替代性多屬微弱，僅肝脂肪達中等（R² 62%），尚無法一致取代切片。",
+            "pub_date": "2026-12"
+          },
+          {
+            "id": "gastro-20261225-04",
+            "title": "Hepatic Steatosis Is Associated With Increased Cardiovascular Risk Through Adverse Coronary Plaque Composition.",
+            "title_zh": "脂肪肝與心血管風險上升有關，部分來自較不穩定的冠狀動脈斑塊",
+            "url": "https://doi.org/10.1016/j.cgh.2026.04.022",
+            "journal": "Clin Gastroenterol Hepatol",
+            "category": "脂肪肝／心血管",
+            "abstract": "Among 3,637 patients in the CT arm of the PROMISE trial, 25.5% had hepatic steatosis. Over a median 25 months, major adverse cardiovascular events occurred in 4.1% with steatosis versus 2.5% without. Risk stayed higher after adjustment for cardiovascular risk score, obesity, stenosis and plaque burden (adjusted HR 1.69; 95% CI 1.12-2.54). Greater noncalcified plaque burden explained 11% of the association, supporting joint liver and cardiovascular risk assessment.",
+            "abstract_zh": "分析PROMISE試驗電腦斷層組3,637人，25.5%有脂肪肝。追蹤中位數25個月，脂肪肝者重大心血管事件率4.1%，無脂肪肝者2.5%；校正心血管風險評分、肥胖、狹窄與斑塊後風險仍較高（HR 1.69）。非鈣化斑塊約解釋其中11%的關聯。",
+            "pub_date": "2026-12"
+          }
+        ],
+        "hepato": [
+          {
+            "id": "hepato-20261225-01",
+            "title": "Refining the definition of MetALD 2.0 for the clinic, research, and clinical trials.",
+            "title_zh": "重新定義 MetALD 2.0：供臨床、研究與試驗使用",
+            "url": "https://doi.org/10.1097/HEP.0000000000001939",
+            "journal": "Hepatology",
+            "category": "脂肪肝／酒精",
+            "abstract": "MetALD describes patients whose liver disease reflects both cardiometabolic risk and alcohol, but the 2023 nomenclature did not say how alcohol should be measured. This review proposes MetALD 2.0, a position on the steatotic liver disease continuum defined by two axes. Alcohol is quantified over the previous 90 days by timeline follow-back, with binge episodes and heavy-drinking duration recorded and phosphatidylethanol as corroboration; the metabolic axis is weighted toward diabetes and obesity.",
+            "abstract_zh": "MetALD指同時受代謝風險與酒精影響的脂肪肝，但2023年命名未說明飲酒如何測量。本文提出MetALD 2.0，以兩軸定位：酒精軸回溯90天飲酒量，另記錄暴飲與重度飲酒時間，並以PEth佐證；代謝軸著重糖尿病與肥胖。作者建議MASH與酒精性肝病試驗都放寬納入這群患者。",
+            "pub_date": "2026-12-17"
+          },
+          {
+            "id": "hepato-20261225-02",
+            "title": "HBV specific cellular and humoral immune responses associated with HBsAg loss in patients with chronic Hepatitis B.",
+            "title_zh": "慢性B肝患者表面抗原消失後的B肝專一性細胞與體液免疫反應",
+            "url": "https://doi.org/10.1097/HEP.0000000000001922",
+            "journal": "Hepatology",
+            "category": "B型肝炎",
+            "abstract": "Investigators compared immune responses in people with chronic hepatitis B and people who had lost HBsAg. T-cell responses to at least one viral antigen were found in 86% after HBsAg loss versus 51% with chronic infection (P=0.0011), and HBsAg-specific responses in 48% versus 14%. Neutralizing activity was detected in 38% versus none. Overall, 91% of those with matched data after HBsAg loss had T-cell responses, neutralizing activity, or both.",
+            "abstract_zh": "研究比較慢性B肝患者與表面抗原已消失者的免疫反應。表面抗原消失者86%測得至少一種B肝抗原的T細胞反應，慢性B肝者為51%；針對表面抗原的反應為48%對14%；中和活性38%對0%。有配對資料者中，91%至少保有其中一種免疫反應，可供功能性治癒研究參考。",
+            "pub_date": "2026-12-14"
+          },
+          {
+            "id": "hepato-20261225-03",
+            "title": "HLA associations in idiosyncratic drug-induced liver injury: Findings from the DILIN and other networks worldwide.",
+            "title_zh": "特異體質藥物性肝損傷與 HLA 基因型的關聯：DILIN 與全球研究網絡的發現",
+            "url": "https://doi.org/10.1097/HEP.0000000000001944",
+            "journal": "Hepatology",
+            "category": "藥物性肝損傷",
+            "abstract": "This review summarizes HLA links to idiosyncratic drug-induced liver injury, drawing on the US DILIN network (about 3,000 cases) and others. The strongest confirmed associations involve amoxicillin-clavulanate and flucloxacillin. HLA-B*35:01 appears to be the main genetic risk factor for injury from several unrelated herbal supplements and is also relevant to trimethoprim-sulfamethoxazole. Such findings can help confirm a diagnosis and prevent recurrence from rechallenge.",
+            "abstract_zh": "回顧DILIN（約3,000例）等全球研究網絡的資料，HLA關聯最強且獲確認的是amoxicillin-clavulanate與flucloxacillin。HLA-B*35:01似為多種草藥補充品肝損傷的主要遺傳風險，也與TMP-SMX有關。這些發現有助確認診斷，並避免再次用藥而復發。",
+            "pub_date": "2026-12-18"
+          },
+          {
+            "id": "hepato-20261225-04",
+            "title": "Artificial intelligence in advanced liver disease: A critical review of prediction, phenotyping and the gap to clinical benefit.",
+            "title_zh": "人工智慧用於晚期肝病：預測、分型，以及與臨床效益之間的落差",
+            "url": "https://doi.org/10.1097/HEP.0000000000001936",
+            "journal": "Hepatology",
+            "category": "晚期肝病／AI",
+            "abstract": "This critical review covers AI in decompensated cirrhosis, acute-on-chronic liver failure, acute liver failure, alcohol-associated hepatitis and transplantation. Some machine-learning models discriminate better than conventional scores, but calibration is often poor and external validation inconsistent. No AI-guided strategy in advanced liver disease has yet improved patient outcomes in a prospective interventional study. The authors call for shared multicenter data and pragmatic trials in which the model decides who is treated or when.",
+            "abstract_zh": "本文檢視AI在失代償性肝硬化、慢性肝衰竭急性發作、急性肝衰竭、酒精性肝炎與肝移植的應用。部分模型的鑑別力優於傳統評分，但校準常不佳、外部驗證不一致；至今沒有AI導引策略在前瞻性介入研究中改善病人預後。作者呼籲以務實試驗驗證實際效益。",
+            "pub_date": "2026-12-22"
+          }
+        ],
+        "diabetes": [
+          {
+            "id": "diabetes-20261225-01",
+            "title": "Efficacy and safety of oral ribupatide (HRS9531) in Chinese adults with obesity: a multicentre, randomised, double-blind, placebo-controlled, phase 2 trial.",
+            "title_zh": "口服 ribupatide（HRS9531）用於中國肥胖成人的療效與安全性：第二期隨機雙盲試驗",
+            "url": "https://doi.org/10.1016/S2213-8587(26)00283-4",
+            "journal": "Lancet Diabetes & Endocrinology",
+            "category": "口服GLP-1/GIP減重藥",
+            "abstract": "This phase 2 trial randomized 166 Chinese adults with obesity but no diabetes to once-daily oral ribupatide, a GLP-1/GIP dual agonist, or placebo for 26 weeks. Mean weight change was -6.7% (10 mg), -11.9% (25 mg) and -11.4% (50 mg) versus -2.1% with placebo. Gastrointestinal events were mostly mild to moderate and caused no discontinuations. One case of gallstones with acute cholecystitis was judged possibly treatment-related.",
+            "abstract_zh": "第二期試驗納入166名無糖尿病的中國肥胖成人，每日口服GLP-1/GIP雙重促效劑ribupatide或安慰劑26週。體重變化在10、25、50 mg組為-6.7%、-11.9%、-11.4%，安慰劑-2.1%。腸胃副作用多屬輕至中度，無人因此停藥；1例膽結石併急性膽囊炎可能與藥物有關。",
+            "pub_date": "2026-12-18"
+          },
+          {
+            "id": "diabetes-20261225-02",
+            "title": "Change in haematocrit following institution of SGLT2 inhibitors in patients with type 2 diabetes and its relationship with cardiovascular outcomes and mid-term prognosis.",
+            "title_zh": "第2型糖尿病患者使用 SGLT2 抑制劑後的血比容變化與心血管預後",
+            "url": "https://doi.org/10.1007/s00125-026-06932-x",
+            "journal": "Diabetologia",
+            "category": "SGLT2抑制劑／心血管",
+            "abstract": "These cohort studies followed people aged 40 or older with type 2 diabetes starting SGLT2 inhibitors, DPP-4 inhibitors or GLP-1 receptor agonists. Median haematocrit rose 1.3% after SGLT2 inhibitors but not with the other classes. SGLT2 inhibitor users whose haematocrit fell had higher odds of death, myocardial infarction, ischaemic heart disease or stroke (aOR 1.17; 95% CI 1.05-1.31). Similar signals in the other two groups suggest the marker is not drug-specific.",
+            "abstract_zh": "世代研究追蹤40歲以上、開始使用SGLT2抑制劑、DPP-4抑制劑或GLP-1藥物的第2型糖尿病患者。SGLT2抑制劑使血比容中位數上升1.3%，另兩類無明顯變化。用藥後血比容不升反降者，死亡與心血管複合事件勝算較高（aOR 1.17）；另兩類藥物也有類似現象，屬觀察性關聯。",
+            "pub_date": "2026-12-22"
+          },
+          {
+            "id": "diabetes-20261225-03",
+            "title": "Heart failure with preserved ejection fraction in type 2 diabetes: management in the diabetes outpatient clinic.",
+            "title_zh": "第2型糖尿病合併射出分率保留型心衰竭：糖尿病門診的處置",
+            "url": "https://doi.org/10.1016/S2213-8587(26)00299-8",
+            "journal": "Lancet Diabetes & Endocrinology",
+            "category": "心腎代謝症候群",
+            "abstract": "This review frames heart failure with preserved ejection fraction in type 2 diabetes as the cardiac expression of a broader cardiovascular-kidney-metabolic disorder, with visceral fat, kidney disease, fatty liver disease and gut microbiome changes among the drivers. Diagnosis is difficult because symptoms overlap with obesity, kidney and lung disease. The authors propose a clinic framework to identify people at risk, define the dominant phenotype and match treatment accordingly.",
+            "abstract_zh": "本文將第2型糖尿病的射出分率保留型心衰竭視為心腎代謝症候群的心臟表現，內臟脂肪、腎病、脂肪肝與腸道菌變化都參與其中。因症狀常與肥胖、腎病及肺病重疊，早期診斷不易。作者提出門診架構：找出高風險者、判定主要表型，再選擇對應治療，並加強與心臟科合作。",
+            "pub_date": "2026-12-21"
+          }
+        ],
+        "ckd": [
+          {
+            "id": "ckd-20261225-01",
+            "title": "Efficacy and Safety of HRS-5965 in Patients with Primary IgAN: Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Phase 2 Trial.",
+            "title_zh": "補體因子B抑制劑 HRS-5965 用於原發性 IgA 腎病變：第二期隨機雙盲試驗",
+            "url": "https://doi.org/10.2215/CJN.0000001280",
+            "journal": "CJASN",
+            "category": "新藥／補體抑制劑",
+            "abstract": "HRS-5965, a selective small-molecule complement factor B inhibitor, was tested in primary IgA nephropathy after at least 12 weeks of optimal renin-angiotensin blockade. Among 111 randomized patients, week-12 change in 24-hour urine protein-to-creatinine ratio versus placebo was -25.6%, -28.7% and -37.8% with 25, 50 and 75 mg twice daily. Reductions were sustained over 24 weeks with stable eGFR, and adverse event rates were comparable to placebo.",
+            "abstract_zh": "HRS-5965為選擇性補體因子B抑制劑，用於已接受至少12週最佳RAS阻斷治療的原發性IgA腎病變。111名隨機分組患者中，25、50、75 mg每日兩次第12週尿蛋白肌酸酐比較安慰劑分別多降25.6%、28.7%、37.8%；效果維持24週，eGFR穩定，不良事件率與安慰劑相近。",
+            "pub_date": "2026-12-22"
+          },
+          {
+            "id": "ckd-20261225-02",
+            "title": "Proteinuria, Genotype, and Kidney Outcomes in Alport Syndrome.",
+            "title_zh": "亞伯氏症候群的蛋白尿、基因型與腎臟預後",
+            "url": "https://doi.org/10.1681/ASN.0000001376",
+            "journal": "JASN",
+            "category": "CKD進展／遺傳腎病",
+            "abstract": "This UK rare kidney disease registry study followed 1,032 people with COL4A3/4/5 variants for a median of 11.6 years. In male X-linked disease, annual eGFR loss accelerated from 1.4 mL/min/1.73 m² at CKD stage 1 to 6.4 at stage 4. At an eGFR of 45, median time to kidney failure was 3.0 years with above-median proteinuria versus 6.5 years below. Proteinuria strongly predicted progression across genotypes.",
+            "abstract_zh": "英國罕見腎病登錄研究追蹤1,032名COL4A3/4/5基因變異者，中位數11.6年。男性X染色體性聯型的eGFR年降幅由CKD第1期1.4加速至第4期6.4 mL/min/1.73 m²。eGFR 45時，蛋白尿高於中位數者約3.0年進入腎衰竭，低於者6.5年；蛋白尿在各基因型都是重要預後指標。",
+            "pub_date": "2026-12-22"
+          },
+          {
+            "id": "ckd-20261225-03",
+            "title": "Cardiac Rehabilitation after Cardiovascular Hospitalization is Associated with Better Survival in Dialysis Patients in a Target Trial Emulation.",
+            "title_zh": "透析患者心血管住院後接受心臟復健與較佳存活相關：目標試驗模擬研究",
+            "url": "https://doi.org/10.2215/CJN.0000001293",
+            "journal": "CJASN",
+            "category": "透析／心臟復健",
+            "abstract": "This French nationwide target trial emulation included 18,941 dialysis patients hospitalized for coronary disease or valve intervention between 2009 and 2023. Cardiac rehabilitation started within 90 days after only 4.2% of eligible admissions. It was associated with lower all-cause mortality (adjusted HR 0.77; 95% CI 0.71-0.83) and fewer major cardiovascular events (adjusted HR 0.76; 95% CI 0.67-0.85). The study is observational, so residual confounding remains possible.",
+            "abstract_zh": "法國全國性研究納入18,941名因冠心病或瓣膜介入住院的透析患者（2009–2023年），僅4.2%的住院在90天內開始心臟復健。復健與較低的全因死亡（校正HR 0.77）及重大心血管事件（校正HR 0.76）相關。此為觀察性研究，不能直接證明因果，但支持更積極轉介。",
+            "pub_date": "2026-12-22"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-18",
       "week_label": "2026 第51週",
       "taiwan_news": [
@@ -689,341 +1024,6 @@
             "abstract_zh": "藥物標靶孟德爾隨機化研究，納入2,369,738人中186,388例CKD。每降低1個標準差三酸甘油酯，基因代理的ANGPTL3抑制（OR 0.76）、ANGPTL4抑制（OR 0.78）及脂蛋白脂酶增強（OR 0.86）均與較低CKD風險及較高eGFR相關，顯示其為CKD防治的潛在治療標靶。",
             "pub_date": "2026-12-01",
             "pmid": "42772348"
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "week_label": "2026 第49週",
-      "taiwan_news": [
-        {
-          "slot": "A",
-          "topic": "C肝口服藥再治療不限次數",
-          "category": "健康政策",
-          "source": "ETtoday健康雲",
-          "pub_date": "2026-11-23",
-          "url": "https://health.ettoday.net/news/3276556",
-          "title": "C肝口服新藥健保給付再鬆綁：12月1日起取消再治療次數上限",
-          "summary": "健保署12月1日起取消C肝全口服新藥療程次數上限（原一般病人2次、高風險族群3次）。療程約8至12週、治癒率約99%；醫師指出重點在阻斷重複感染者的傳播鏈，並呼籲矯正機關入監即篩檢。",
-          "id": "tw-20261204-01",
-          "tag": "健康政策"
-        },
-        {
-          "slot": "B",
-          "topic": "肝基會免費篩檢成果FIB-4",
-          "category": "肝膽腸胃",
-          "source": "聯合新聞網",
-          "pub_date": "2026-12-03",
-          "url": "https://udn.com/news/story/7266/9917146",
-          "title": "肝基會今年免費篩檢8,715人次、揪出25例疑似肝癌，明年起加做FIB-4肝纖維化評估",
-          "summary": "肝基會公布今年免費抽血與腹部超音波篩檢服務8,715人次，發現25例疑似肝癌；去年超音波受檢者脂肪肝檢出率近5成。明年起逐步加入FIB-4肝纖維化指數，B、C肝帶原者建議至少每半年做一次超音波。",
-          "id": "tw-20261204-02",
-          "tag": "肝膽腸胃"
-        },
-        {
-          "slot": "C",
-          "topic": "輪狀病毒疫苗短缺調度",
-          "category": "肝膽腸胃",
-          "source": "衛生福利部疾病管制署",
-          "pub_date": "2026-12-03",
-          "url": "https://www.cdc.gov.tw/Bulletin/Detail/PQSB8Huiq6rq40NEpLD2Xg?typeid=9",
-          "title": "自費3劑型輪狀病毒疫苗短缺：疾管署調度1,800劑供銜接接種",
-          "summary": "部分院所自費3劑型輪狀病毒疫苗短缺，疾管署調度1,800劑供已開始接種的幼兒銜接，12月3日起陸續配送；2劑型供貨正常。公費接種仍訂2027年1月1日上路，對象為2026年6月1日後出生幼兒，最晚8個月大前完成。",
-          "id": "tw-20261204-03",
-          "tag": "肝膽腸胃"
-        },
-        {
-          "slot": "D",
-          "topic": "糖尿病身體發熱胰臟癌警訊",
-          "category": "癌症",
-          "source": "ETtoday健康雲",
-          "pub_date": "2026-12-03",
-          "url": "https://health.ettoday.net/news/3282602",
-          "title": "糖尿病友常覺得「身體熱熱的」又變瘦？醫師提醒胰臟癌確診前的三階段變化",
-          "summary": "安南醫院副院長許秉毅分享65歲糖尿病友案例：長期自覺身體發熱，後來腹部不適、體重驟降，檢查發現胰尾5公分腫瘤併肝轉移。糖尿病友罹胰臟癌風險約為一般人2倍，若血糖突然難控制、不明原因體重下降應儘早檢查。",
-          "id": "tw-20261204-04",
-          "tag": "癌症"
-        },
-        {
-          "slot": "E",
-          "topic": "B肝新藥bepirovirsen台灣核准",
-          "category": "肝膽腸胃",
-          "source": "食藥署藥品仿單查詢平台",
-          "pub_date": "2026-11-24",
-          "url": "https://mcp.fda.gov.tw/im_detail_1/衛部藥輸字第029259號",
-          "title": "B肝新藥 bepirovirsen（賀舒肝）取得台灣藥證：24週皮下注射的有限療程",
-          "summary": "食藥署11月24日核發bepirovirsen（賀舒肝）藥證，適用於已穩定服用口服抗病毒藥至少6個月、病毒受抑制、表面抗原≤3,000 IU/mL且無肝硬化的慢性B肝成人。須併用口服藥，每次300毫克皮下注射、最長24週；第三期試驗約兩成達功能性治癒。",
-          "id": "tw-20261204-05",
-          "tag": "肝膽腸胃"
-        }
-      ],
-      "academic": {
-        "nejm": [
-          {
-            "id": "nejm-20261204-01",
-            "title": "Survodutide Once Weekly in Adults with Obesity and Type 2 Diabetes.",
-            "title_zh": "每週一次 Survodutide 用於肥胖合併第 2 型糖尿病成人",
-            "url": "https://doi.org/10.1056/NEJMoa2607219",
-            "journal": "NEJM",
-            "category": "肥胖代謝",
-            "abstract": "In the phase 3 SYNCHRONIZE-2 trial, 752 adults with type 2 diabetes and BMI of 27 or more received weekly survodutide (a glucagon/GLP-1 receptor dual agonist) 3.6 mg, 6.0 mg, or placebo. Week-76 weight change was -8.2%, -9.8%, and -3.9%; at least 5% weight loss occurred in 57.6%, 64.5%, and 35.1% (P<0.001). HbA1c fell 0.9, 0.8, and 0.2 percentage points. Gastrointestinal adverse events affected 72.8%, 77.7%, and 38.6%.",
-            "abstract_zh": "第三期試驗納入 752 位第 2 型糖尿病且 BMI≥27 成人，每週 survodutide 3.6 mg、6.0 mg 或安慰劑。第 76 週體重變化 -8.2%、-9.8%、-3.9%；減重≥5% 者 57.6%、64.5%、35.1%（P<0.001）。腸胃道不良事件 72.8%、77.7%、38.6%。",
-            "pub_date": "2026-12-03"
-          },
-          {
-            "id": "nejm-20261204-02",
-            "title": "Clopidogrel or Dual Antiplatelet Therapy in High-Ischemic-Risk Patients.",
-            "title_zh": "高缺血風險病人使用 Clopidogrel 單一療法或雙重抗血小板治療",
-            "url": "https://doi.org/10.1056/NEJMoa2608533",
-            "journal": "NEJM",
-            "category": "心血管",
-            "abstract": "The open-label A-CLOSE noninferiority trial in South Korea randomized 3203 high-ischemic-risk patients 12 months after drug-eluting stent implantation to clopidogrel monotherapy or extended DAPT. Net adverse clinical events at 24 months occurred in 5.0% vs 5.1% (P=0.001 for noninferiority). However, ischemic events were more frequent with monotherapy (3.7% vs 1.6%; HR 2.33), whereas BARC type 2, 3, or 5 bleeding was less frequent (1.8% vs 4.1%; HR 0.43).",
-            "abstract_zh": "3203 位塗藥支架置放滿 12 個月的高缺血風險病人，clopidogrel 單一療法與延長 DAPT 的 24 個月淨臨床不良事件為 5.0% 比 5.1%，達不劣性；但缺血事件較多（3.7% 比 1.6%），出血較少（1.8% 比 4.1%）。",
-            "pub_date": "2026-12-03"
-          },
-          {
-            "id": "nejm-20261204-03",
-            "title": "Short or Long Antibiotic Regimens in Orthopedics.",
-            "title_zh": "骨科感染術後短療程或長療程全身性抗生素",
-            "url": "https://doi.org/10.1056/NEJMoa2506756",
-            "journal": "NEJM",
-            "category": "感染",
-            "abstract": "The open-label SOLARIO noninferiority trial randomized 500 adults who had surgery for orthopedic infection with implantation of a local-antibiotic carrier to short (7 days or less) or long (4 weeks or more) systemic antibiotic therapy. Definite treatment failure by 12 months occurred in 11.1% vs 14.1% (risk difference -3.0 percentage points; 95% CI -9.0 to 3.0), meeting the 10-point noninferiority margin. Possibly treatment-related symptoms by week 6 occurred in 17.2% vs 45.2%.",
-            "abstract_zh": "500 位骨科感染術後並植入局部抗生素載體的成人，全身性抗生素短療程（≤7 天）對長療程（≥4 週）的 12 個月明確治療失敗率為 11.1% 比 14.1%（風險差 -3.0 個百分點），達不劣性；治療相關症狀 17.2% 比 45.2%。",
-            "pub_date": "2026-12-03"
-          }
-        ],
-        "lancet": [
-          {
-            "id": "lancet-20261204-01",
-            "title": "Treatment targets in moderately-to-severely active ulcerative colitis (VERDICT): a phase 4, randomised controlled trial.",
-            "title_zh": "中重度活動性潰瘍性結腸炎的治療目標（VERDICT）：第四期隨機對照試驗",
-            "url": "https://doi.org/10.1016/S0140-6736(26)02036-2",
-            "journal": "Lancet",
-            "category": "發炎性腸道疾病",
-            "abstract": "VERDICT randomized 672 adults with moderately-to-severely active ulcerative colitis (2:3:5) to vedolizumab-based treatment escalation targeting corticosteroid-free symptomatic remission, symptomatic plus endoscopic remission, or symptomatic, endoscopic, and histological remission (Geboes score <2B.0). Among the 400 patients who reached their target by week 48, time to a UC-related complication was longer with the histological target than the symptomatic target (HR 0.33; 95% CI 0.17-0.67; p=0.0014). Serious adverse events occurred in 12% overall.",
-            "abstract_zh": "672 位中重度潰瘍性結腸炎成人隨機分派至症狀、症狀加內視鏡、或再加組織學緩解三種治療目標（vedolizumab 升階）。達標者中，組織學目標組較症狀目標組延後 UC 相關併發症（HR 0.33，95% CI 0.17–0.67）。",
-            "pub_date": "2026-11-30"
-          },
-          {
-            "id": "lancet-20261204-02",
-            "title": "Efficacy and safety of efinopegdutide in adults with metabolic dysfunction-associated steatohepatitis and stage 2-3 fibrosis: a phase 2b, randomised, placebo-controlled study.",
-            "title_zh": "Efinopegdutide 用於代謝功能障礙相關脂肪肝炎合併第 2–3 期纖維化成人的療效與安全性：第 2b 期隨機安慰劑對照試驗",
-            "url": "https://doi.org/10.1016/S0140-6736(26)02043-X",
-            "journal": "Lancet",
-            "category": "肝臟／MASH",
-            "abstract": "This phase 2b trial assigned 381 treated adults with biopsy-confirmed MASH and F2-F3 fibrosis to weekly efinopegdutide (a GLP-1-glucagon receptor co-agonist) 4, 7, or 10 mg, placebo, or open-label semaglutide 2.4 mg. At week 52, MASH resolution without fibrosis worsening occurred in 56%, 63%, and 61% vs 13% with placebo (all p<0.0001) and 53% with semaglutide. Fibrosis improvement occurred in 43%, 52%, and 34% vs 21%. Discontinuation for adverse events was 11% at 10 mg.",
-            "abstract_zh": "381 位 MASH 合併 F2–F3 纖維化成人，每週 efinopegdutide 4、7、10 mg 於第 52 週 MASH 緩解且纖維化未惡化比例為 56%、63%、61%，安慰劑 13%（p<0.0001）；纖維化改善 43%、52%、34% 比 21%。",
-            "pub_date": "2026-11-28"
-          }
-        ],
-        "jama": [
-          {
-            "id": "jama-20261204-01",
-            "title": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age: A Cluster Randomized Clinical Trial.",
-            "title_zh": "9至10歲與11至12歲開始接種HPV疫苗之比較：群集隨機臨床試驗",
-            "url": "https://doi.org/10.1001/jama.2026.25893",
-            "journal": "JAMA",
-            "category": "疫苗與癌症預防",
-            "abstract": "In this cluster randomized trial of 31 pediatric practices in California and Colorado (62,246 patients), a policy recommending HPV vaccination at 9 to 10 years vs 11 to 12 years led to earlier completion of the 2-dose series (median age 12.2 vs 13.3 years; adjusted HR 2.37, 95% CI 1.94-2.89). Completion by age 13 was 61.7% vs 45.1% (risk ratio 1.37, 95% CI 1.04-1.74), supporting a preferential recommendation for earlier initiation.",
-            "abstract_zh": "群集隨機試驗納入美國31家兒科診所、62,246名病人。建議9至10歲（相較11至12歲）開始接種HPV疫苗，完成兩劑的年齡中位數較早（12.2比13.3歲；校正HR 2.37），13歲前完成率較高（61.7%比45.1%；RR 1.37），支持優先建議提早接種。",
-            "pub_date": "2026-12-02"
-          },
-          {
-            "id": "jama-20261204-02",
-            "title": "LDL Cholesterol Lowering With Evolocumab Before Percutaneous Coronary Intervention for Acute Myocardial Infarction: The AMUNDSEN Randomized Clinical Trial.",
-            "title_zh": "急性心肌梗塞經皮冠狀動脈介入治療前以evolocumab降低LDL膽固醇：AMUNDSEN隨機臨床試驗",
-            "url": "https://doi.org/10.1001/jama.2026.17302",
-            "journal": "JAMA",
-            "category": "心血管／血脂",
-            "abstract": "AMUNDSEN randomized 2161 patients with high-risk acute MI at 48 sites to evolocumab 140 mg every 2 weeks for 1 year, started before PCI, plus standard care or standard care alone. At 12 months, LDL-C below 55 mg/dL with at least a 50% reduction was achieved in 82% vs 40% (adjusted OR 5.54, 95% CI 4.50-6.82). All-cause death or unplanned cardiovascular hospitalization did not differ (14.6% vs 15.4%; adjusted OR 0.94; P = .59).",
-            "abstract_zh": "2161名高風險急性心肌梗塞病人隨機分派，於PCI前開始evolocumab 140 mg每2週一次共1年併用標準治療，或僅標準治療。12個月LDL-C低於55 mg/dL且降幅至少50%者為82%比40%（校正OR 5.54）；全因死亡或非計畫性心血管住院無差異（14.6%比15.4%）。",
-            "pub_date": "2026-12-01"
-          },
-          {
-            "id": "jama-20261204-03",
-            "title": "Cefepime-Zidebactam vs Meropenem for Complicated Urinary Tract Infection or Acute Pyelonephritis: A Randomized Clinical Trial.",
-            "title_zh": "Cefepime-zidebactam與meropenem治療複雜性泌尿道感染或急性腎盂腎炎之比較：隨機臨床試驗",
-            "url": "https://doi.org/10.1001/jama.2026.22301",
-            "journal": "JAMA",
-            "category": "感染",
-            "abstract": "This phase 3, double-blind trial at 44 centers in 9 countries randomized 530 hospitalized adults with complicated UTI or acute pyelonephritis 2:1 to cefepime-zidebactam or meropenem for 7 to 10 days. Overall treatment success (clinical cure plus microbiologic eradication) at test of cure was 89.0% vs 68.4% (difference 20.6 percentage points, 95% CI 12.3-29.5), meeting noninferiority. Clinical cure was similar (96.8% vs 94.9%); treatment-emergent adverse events occurred in 31.8% vs 28.2%.",
-            "abstract_zh": "第三期雙盲試驗將530名複雜性泌尿道感染或急性腎盂腎炎住院成人以2:1分派至cefepime-zidebactam或meropenem，治療7至10天。整體治療成功率為89.0%比68.4%（差異20.6個百分點，95% CI 12.3-29.5），達不劣性；不良事件為31.8%比28.2%。",
-            "pub_date": "2026-11-30"
-          },
-          {
-            "id": "jama-20261204-04",
-            "title": "Prehospital Fluid Resuscitation for Patients With Suspected Sepsis: The PITSTOP-Fluids Factorial Randomized Clinical Trial.",
-            "title_zh": "疑似敗血症病人之到院前輸液復甦：PITSTOP-Fluids析因隨機臨床試驗",
-            "url": "https://doi.org/10.1001/jama.2026.25614",
-            "journal": "JAMA",
-            "category": "重症／敗血症",
-            "abstract": "In this 2 x 2 factorial trial across 4 Ontario paramedic services, 1686 adults with suspected sepsis (suspected infection, fever, and systolic blood pressure below 100 mm Hg) were randomized to liberal prehospital fluids (up to 2 L of normal saline) or usual care. Median volume given was 1500 mL vs 500 mL. Hospital mortality was 18.0% vs 18.3% (risk ratio 0.98, 95% CI 0.80-1.20; P = .82), and all 17 secondary outcomes were similar.",
-            "abstract_zh": "析因隨機試驗納入加拿大安大略省1686名疑似敗血症成人，比較到院前寬鬆輸液（生理食鹽水最多2 L）與常規處置。輸液量中位數為1500比500 mL；住院死亡率18.0%比18.3%（RR 0.98，95% CI 0.80-1.20），17項次要結果均相近。",
-            "pub_date": "2026-11-24"
-          }
-        ],
-        "gastro": [
-          {
-            "id": "gastro-20261204-01",
-            "title": "Economic evaluation of colorectal cancer screening with fecal occult blood tests: causal inference using real-world data.",
-            "title_zh": "糞便潛血檢查大腸直腸癌篩檢之經濟評估：運用真實世界資料的因果推論",
-            "url": "https://doi.org/10.1053/j.gastro.2026.11.008",
-            "journal": "Gastroenterology",
-            "category": "大腸癌篩檢",
-            "abstract": "Using Stockholm register data on 359,229 invitees and non-invitees aged 60-80, this study assessed the cost-effectiveness of invitation to biennial gFOBT/FIT screening (up to five rounds) with follow-up colonoscopy. No evidence was found of gained life-years (-0.01; 95% CI -0.37 to 0.35), lower healthcare costs (-€177) or positive net monetary benefit (-€323). Cost-effectiveness could be neither confirmed nor disproved, calling for further programme optimisation.",
-            "abstract_zh": "瑞典斯德哥爾摩登錄資料追蹤359,229名60–80歲受邀與未受邀者，評估每兩年gFOBT/FIT篩檢之成本效益。未見存活人年增加（-0.01；95% CI -0.37至0.35）、醫療成本降低（-177歐元）或正向淨貨幣效益（-323歐元），成本效益無法證實亦無法否定。",
-            "pub_date": "2026-11-30"
-          },
-          {
-            "id": "gastro-20261204-02",
-            "title": "Serrated Polyposis Syndrome: A Review and Consensus Statement by the US Multi-Society Task Force on Colorectal Cancer.",
-            "title_zh": "鋸齒狀息肉症候群：美國大腸直腸癌多學會工作小組之回顧與共識聲明",
-            "url": "https://doi.org/10.1053/j.gastro.2026.09.001",
-            "journal": "Gastroenterology",
-            "category": "大腸息肉與遺傳性腫瘤",
-            "abstract": "This US Multi-Society Task Force consensus reviews serrated polyposis syndrome (SPS), the most common yet under-recognised polyposis syndrome, diagnosed by WHO clinical criteria based on serrated polyp size, cumulative number and location. SPS raises prevalent and incident colorectal cancer risk; meticulous clearing and frequent surveillance colonoscopy are advised, with surgery for cancer or endoscopically unmanageable burden. Germline testing is reserved for suspected known hereditary syndromes, and first-degree relatives should undergo colonoscopic screening.",
-            "abstract_zh": "美國多學會工作小組共識：鋸齒狀息肉症候群為最常見卻常被忽略的息肉症，依WHO臨床準則診斷，大腸直腸癌風險上升。建議仔細清除息肉並密集大腸鏡追蹤；罹癌或內視鏡無法控制者手術。基因檢測僅限符合已知遺傳症候群者，一等親應接受大腸鏡篩檢。",
-            "pub_date": "2026-12-01"
-          },
-          {
-            "id": "gastro-20261204-03",
-            "title": "Long-Term Incidence of Hepatocellular Carcinoma After Hepatitis B Surface Antigen Seroclearance.",
-            "title_zh": "B型肝炎表面抗原血清清除後肝細胞癌之長期發生率",
-            "url": "https://doi.org/10.1053/j.gastro.2026.06.022",
-            "journal": "Gastroenterology",
-            "category": "B型肝炎與肝癌監測",
-            "abstract": "In a Hong Kong territory-wide cohort of 13,379 chronic hepatitis B patients with HBsAg seroclearance (2000-2022; 14.6% cirrhotic), 274 (2.0%) developed HCC at a median of 5.6 years. Annual incidence was 0.43% and 0.62% in cirrhotics clearing before and after age 50, but 0.03% in non-cirrhotics clearing before 50, matching the general population. Non-cirrhotic men under 40 and women under 50 may not need routine surveillance.",
-            "abstract_zh": "香港全區世代納入13,379名HBsAg血清清除者（14.6%肝硬化），274人（2.0%）發生肝癌，中位5.6年。肝硬化者年發生率0.43%–0.62%；無肝硬化且50歲前清除者僅0.03%，與一般族群相當。無肝硬化之40歲以下男性及50歲以下女性或可免常規監測。",
-            "pub_date": "2026-12-01"
-          },
-          {
-            "id": "gastro-20261204-04",
-            "title": "Acupuncture Versus Sham Non-Acupoint Acupuncture for Irritable Bowel Syndrome: A Systematic Review and Meta-Analysis.",
-            "title_zh": "針灸與非穴位假針灸治療大腸激躁症之比較：系統性回顧與統合分析",
-            "url": "https://doi.org/10.1053/j.gastro.2026.06.017",
-            "journal": "Gastroenterology",
-            "category": "大腸激躁症",
-            "abstract": "This systematic review included 12 randomized trials (1105 participants) comparing acupuncture with sham non-acupoint acupuncture for IBS; 11 were meta-analysed. Acupuncture gave a higher response rate (RR 1.61; 95% CI 1.25-2.07; I2 77%) and improved symptom severity at end of treatment (SMD 0.79) and follow-up (SMD 0.70), plus quality of life (SMD 0.36). Sensitivity analysis confirmed only response rate and end-of-treatment severity; heterogeneity was high and certainty low.",
-            "abstract_zh": "系統性回顧納入12項隨機試驗（1105人），比較針灸與非穴位假針灸治療大腸激躁症。針灸反應率較高（RR 1.61；95% CI 1.25–2.07），療程結束時症狀嚴重度改善（SMD 0.79）。惟異質性高（I² 77%–86%）、證據確定性低，仍需大型試驗驗證。",
-            "pub_date": "2026-12-01"
-          }
-        ],
-        "hepato": [
-          {
-            "id": "hepato-20261204-01",
-            "title": "Vitamin E dosing study (VEDS) in patients with metabolic dysfunction-associated steatotic liver disease with elevated aminotransferases: A multicenter, randomized, placebo-controlled trial.",
-            "title_zh": "代謝功能障礙相關脂肪性肝病合併轉胺酶升高患者之維生素E劑量研究（VEDS）：多中心隨機安慰劑對照試驗",
-            "url": "https://doi.org/10.1097/HEP.0000000000001797",
-            "journal": "Hepatology",
-            "category": "脂肪肝",
-            "abstract": "In this multicenter trial, adults with suspected MASH (CAP >280 dB/m, ALT ≥60 U/L) were randomized to natural vitamin E 200, 400 or 800 IU daily or placebo for 24 weeks; 200 completed. ALT fell 38%, 36% and 36% versus 12% with placebo (p≤0.001 for all), and normalized in 49%, 37% and 50% versus 22%. CAP and stiffness changes were non-significant. Adverse events were mild-to-moderate and similar to placebo.",
-            "abstract_zh": "多中心隨機試驗將疑似MASH成人（CAP >280 dB/m、ALT ≥60 U/L）分派至維生素E每日200、400、800 IU或安慰劑24週，200人完成。ALT降幅38%、36%、36%，安慰劑12%（皆p≤0.001）；ALT正常化49%、37%、50%對22%。不良事件與安慰劑相近。",
-            "pub_date": "2026-12-01"
-          },
-          {
-            "id": "hepato-20261204-02",
-            "title": "A randomized controlled trial of stepped treatment to reduce unhealthy alcohol use in patients with chronic liver disease.",
-            "title_zh": "階梯式治療減少慢性肝病患者不健康飲酒之隨機對照試驗",
-            "url": "https://doi.org/10.1097/HEP.0000000000001796",
-            "journal": "Hepatology",
-            "category": "酒精相關肝病",
-            "abstract": "This trial randomized 157 chronic liver disease patients with unhealthy alcohol use (48% cirrhotic, 78% alcohol use disorder) to telehealth stepped alcohol treatment (motivational interviewing, then addiction medicine referral; n=81) or usual care (n=76). The primary outcome, proportion drinking below moderate level, did not differ. Stepped treatment produced greater reductions in drinks per week at months 3 and 6 (both p=0.03); 30-day abstinence was 29% versus 18% (p=0.14).",
-            "abstract_zh": "157名不健康飲酒之慢性肝病患者（48%肝硬化）隨機分派至遠距階梯式酒精治療（動機式晤談，必要時轉介成癮醫學）或常規照護。主要終點（飲酒低於中度之比例）無差異；但治療組第3、6個月每週飲酒量降幅較大（皆p=0.03），30天戒酒率29%對18%（p=0.14）。",
-            "pub_date": "2026-12-01"
-          },
-          {
-            "id": "hepato-20261204-03",
-            "title": "Definition, diagnosis, and treatment of primary biliary cholangitis-autoimmune hepatitis (PBC-AIH) variant: An international expert Delphi consensus.",
-            "title_zh": "原發性膽汁性膽管炎-自體免疫性肝炎（PBC-AIH）變異型之定義、診斷與治療：國際專家德菲法共識",
-            "url": "https://doi.org/10.1097/HEP.0000000000001793",
-            "journal": "Hepatology",
-            "category": "自體免疫肝病",
-            "abstract": "This two-round modified RAND/UCLA Delphi process, endorsed by ERN RARE-LIVER, the Global PBC Study Group and IAIHG, involved 74 hepatologists and 14 liver pathologists. The panel agreed PBC-AIH should be termed a variant rather than an overlap syndrome, that liver biopsy is required for diagnosis, and that diagnosis be periodically re-evaluated. Prognosis is worse than PBC alone unless immunosuppression is given; therapy should reflect interface hepatitis severity, stage, age, comorbidities and patient preference.",
-            "abstract_zh": "74位肝臟科與14位肝臟病理科醫師參與兩輪德菲法共識：PBC-AIH應稱「變異型」而非重疊症候群，診斷須肝切片並定期重新評估；未接受免疫抑制者預後較單純PBC差。免疫抑制治療應依界面性肝炎嚴重度、分期、年齡、共病及病人意願決定。",
-            "pub_date": "2026-12-01"
-          },
-          {
-            "id": "hepato-20261204-04",
-            "title": "Outcomes of Y90-radioembolization as downstaging to liver transplantation in patients with hepatocellular carcinoma and tumoral portal vein thrombosis.",
-            "title_zh": "釔-90放射栓塞作為肝細胞癌合併門靜脈腫瘤栓塞患者肝臟移植前降期治療之成效",
-            "url": "https://doi.org/10.1097/HEP.0000000000001801",
-            "journal": "Hepatology",
-            "category": "肝癌",
-            "abstract": "Across five Italian transplant centers, 240 HCC patients with tumoral portal vein thrombosis received Y90 radioembolization (2010-2023); 61 (25.4%) achieved sustained downstaging and 37 (15.4%) underwent liver transplantation, a median 17 months after treatment. Among downstaged patients, transplantation lowered 60-month cancer-related death (15.8% vs 45.2%; sHR 0.221). Post-transplant 3- and 5-year overall survival was 67.2% and 61.6%, recurrence-free survival 79.3% at both; 56.7% of explants showed complete necrosis.",
-            "abstract_zh": "義大利五中心240名肝癌合併門靜脈腫瘤栓塞患者接受釔-90放射栓塞，61人（25.4%）持續降期，37人（15.4%）接受肝移植。降期者中，移植組60個月癌症相關死亡較低（15.8%對45.2%；sHR 0.221）。移植後5年整體存活61.6%、無復發存活79.3%。",
-            "pub_date": "2026-12-01"
-          }
-        ],
-        "diabetes": [
-          {
-            "id": "diabetes-20261204-01",
-            "title": "Efficacy and safety of oral orforglipron in Japanese participants with obesity disease (ATTAIN-J): a double-blind, randomised, placebo-controlled, parallel-group, phase 3 trial.",
-            "title_zh": "口服 orforglipron 用於日本肥胖症患者之療效與安全性（ATTAIN-J）：雙盲、隨機、安慰劑對照、平行分組第三期試驗",
-            "url": "https://doi.org/10.1016/S2213-8587(26)00232-9",
-            "journal": "Lancet Diabetes & Endocrinology",
-            "category": "口服 GLP-1 減重",
-            "abstract": "ATTAIN-J, a phase 3 trial at 16 Japanese centres, randomised 238 adults with obesity disease to once-daily oral orforglipron 6, 12 or 36 mg or placebo. At week 72, mean bodyweight change was -5.9%, -8.7% and -7.9% versus -0.6% with placebo (all p<0.0001); at least 5% weight loss occurred in 45.6%, 60.8% and 58.8% versus 15.2%. Adverse events were mostly mild-to-moderate gastrointestinal symptoms; nausea led to discontinuation in up to 8% (36 mg).",
-            "abstract_zh": "ATTAIN-J 第三期試驗將 238 位日本肥胖症成人隨機分派至每日口服 orforglipron 6、12、36 mg 或安慰劑。第 72 週體重變化為 -5.9%、-8.7%、-7.9% 對 -0.6%（皆 p<0.0001）；減重至少 5% 者 45.6%–60.8% 對 15.2%。不良事件多為輕至中度腸胃道症狀。",
-            "pub_date": "2026-12-01"
-          },
-          {
-            "id": "diabetes-20261204-02",
-            "title": "A Phase 2, Double-Blind, Randomized, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Acmopatide (CT-868), a Fully Biased GLP-1/GIP Receptor Agonist, in Adults With Type 1 Diabetes and Overweight or Obesity.",
-            "title_zh": "完全偏向性 GLP-1/GIP 受體促效劑 acmopatide（CT-868）用於第 1 型糖尿病合併過重或肥胖成人之療效與安全性：第二期雙盲隨機安慰劑對照試驗",
-            "url": "https://doi.org/10.2337/dc26-1059",
-            "journal": "Diabetes Care",
-            "category": "GLP-1/GIP 雙重促效劑",
-            "abstract": "In this 16-week phase 2 trial, 111 adults with type 1 diabetes (HbA1c 7.0-10.0%, BMI ≥27 kg/m2) received once-daily subcutaneous acmopatide 1.8, 4.1 or 6.6 mg or placebo. HbA1c fell 0.4-0.6% versus 0.3% with placebo (placebo-adjusted -0.3% for 4.1 mg, P = 0.020). Body weight decreased 3.3-6.7% versus a 0.3% gain (all P < 0.01), and insulin dose declined. Adverse events were mainly gastrointestinal; no diabetic ketoacidosis or severe hypoglycemia occurred.",
-            "abstract_zh": "此 16 週第二期試驗納入 111 位第 1 型糖尿病合併過重或肥胖成人，每日皮下注射 acmopatide 或安慰劑。HbA1c 下降 0.4–0.6% 對 0.3%（4.1 mg 校正差異 -0.3%，P = 0.020）；體重減少 3.3–6.7% 對增加 0.3%。無糖尿病酮酸中毒或嚴重低血糖。",
-            "pub_date": "2026-12-01"
-          },
-          {
-            "id": "diabetes-20261204-03",
-            "title": "Comparative Incidence of Major Adverse Liver Outcomes and Other Major Complications in Type 2 Diabetes: A Nationwide Cohort Study of 539,914 Swedish Individuals.",
-            "title_zh": "第 2 型糖尿病重大肝臟不良結果與其他主要併發症之發生率比較：瑞典 539,914 人全國性世代研究",
-            "url": "https://doi.org/10.2337/dc26-1444",
-            "journal": "Diabetes Care",
-            "category": "糖尿病肝臟併發症",
-            "abstract": "Using the Swedish National Diabetes Register, investigators followed 539,914 patients first registered with type 2 diabetes in 2002-2022 (median age 63 years, median BMI 29.9 kg/m2). Five-year cumulative incidence, with non-outcome deaths as competing events, was highest for MACE (11.2%), followed by major adverse liver outcomes (0.90%), peripheral angiopathy or neuropathy (0.75%), severe retinopathy (0.44%) and kidney failure (0.43%). The authors note that liver fibrosis screening remains low despite guideline recommendations.",
-            "abstract_zh": "瑞典全國糖尿病登錄 539,914 位第 2 型糖尿病患者之 5 年累積發生率：MACE 最高（11.2%），重大肝臟不良結果 MALO 居次（0.90%），高於周邊血管或神經病變（0.75%）、嚴重視網膜病變（0.44%）及腎衰竭（0.43%）；然而肝纖維化篩檢率仍偏低。",
-            "pub_date": "2026-12-01"
-          }
-        ],
-        "ckd": [
-          {
-            "id": "ckd-20261204-01",
-            "title": "Results from the Phase 2 Explore-CKD Trial of lorundrostat, a novel aldosterone synthase inhibitor, in participants with uncontrolled hypertension, chronic kidney disease, and albuminuria.",
-            "title_zh": "新型醛固酮合成酶抑制劑 lorundrostat 用於未控制高血壓、慢性腎臟病合併白蛋白尿患者之第二期 Explore-CKD 試驗結果",
-            "url": "https://doi.org/10.1016/j.kint.2026.08.021",
-            "journal": "Kidney International",
-            "category": "CKD 新藥／醛固酮合成酶抑制劑",
-            "abstract": "Explore-CKD was a randomized, double-blind, placebo-controlled crossover trial of lorundrostat 25 mg/day added to an SGLT2 inhibitor in 59 adults with uncontrolled hypertension, CKD and albuminuria on RAAS blockade (76% type 2 diabetes; cystatin C-eGFR 43 mL/min per 1.73 m2). Over four-week periods, placebo-adjusted automated office systolic pressure fell 7.5 mm Hg (95% CI -12.3 to -2.7) and UACR 25.6%. eGFR declined from 42.9 to 40.1; three participants discontinued for adverse events.",
-            "abstract_zh": "Explore-CKD 隨機雙盲交叉試驗於 59 位未控制高血壓合併 CKD 及白蛋白尿之成人，在 SGLT2 抑制劑之上加用 lorundrostat 25 mg/日四週。經安慰劑校正，自動診間收縮壓下降 7.5 mm Hg、UACR 降低 25.6%；eGFR 由 42.9 降至 40.1，3 人因不良事件停藥。",
-            "pub_date": "2026-12-01"
-          },
-          {
-            "id": "ckd-20261204-02",
-            "title": "Prevalence and significance of family history of kidney disease in the electronic health record in three United States health systems.",
-            "title_zh": "美國三大醫療體系電子病歷中腎臟病家族史之盛行率與臨床意義",
-            "url": "https://doi.org/10.1016/j.kint.2026.08.028",
-            "journal": "Kidney International",
-            "category": "CKD 風險辨識",
-            "abstract": "This cross-sectional study covered 1,130,961 adult primary-care patients in three US health systems (2020-2023). A family history of CKD was recorded in only 5.4%, versus 39.1% for diabetes and 35.3% for hypertension. Its prevalence rose with CKD stage, from 6.6% in stage 2 to 17.7% in stage 5. CKD family history was independently associated with CKD (pooled OR 1.39, 95% CI 1.24-1.57) and kidney failure (OR 3.16, 95% CI 1.92-5.22).",
-            "abstract_zh": "此橫斷面研究納入美國三大醫療體系 1,130,961 位成人。病歷記載 CKD 家族史者僅 5.4%，低於糖尿病（39.1%）與高血壓（35.3%）；盛行率由 CKD 第 2 期 6.6% 升至第 5 期 17.7%。CKD 家族史與 CKD（OR 1.39）及腎衰竭（OR 3.16）獨立相關。",
-            "pub_date": "2026-12-01"
-          },
-          {
-            "id": "ckd-20261204-03",
-            "title": "The Crossroads Between the Kidney and Gastrointestinal Disorders: Core Curriculum 2026.",
-            "title_zh": "腎臟與腸胃道疾病的交會：2026 核心課程",
-            "url": "https://doi.org/10.1053/j.ajkd.2026.08.005",
-            "journal": "AJKD",
-            "category": "腸腎軸綜論",
-            "abstract": "This case-based AJKD Core Curriculum reviews the bidirectional gut-kidney axis: gut microbiome alterations can promote CKD progression, while uremic toxins from advanced kidney dysfunction harm intestinal health. It explores the role of incretin hormones, particularly GLP-1, in gut-kidney signaling, the link between gastrointestinal illness and IgA nephropathy, and kidney manifestations of inflammatory bowel disease. It also covers how CKD and end-stage kidney disease raise gastrointestinal disease risk, complicate its management, and how CKD therapies affect gastrointestinal symptoms.",
-            "abstract_zh": "此 AJKD 核心課程以病例回顧雙向腸腎軸：腸道菌相改變可促進 CKD 惡化，尿毒素亦損害腸道健康。內容涵蓋 GLP-1 等腸泌素的角色、腸胃道疾病與 IgA 腎病變的關聯、發炎性腸道疾病的腎臟表現，以及 CKD 與末期腎臟病對腸胃道疾病風險、處置及症狀的影響。",
-            "pub_date": "2026-12-01"
           }
         ]
       }
